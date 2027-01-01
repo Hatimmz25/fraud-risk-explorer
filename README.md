@@ -1,5 +1,7 @@
 # Fraud Risk Explorer
 
+[![Live Demo on Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fraud-risk-explorer.streamlit.app/) · [**Live Demo**](https://fraud-risk-explorer.streamlit.app/)
+
 **Explore how transfer behavior changes a model’s risk score.** This interactive Streamlit dashboard uses an Explainable Boosting Machine (EBM) to show how much each input contributes to a prediction. Change the transfer amount, recipient history, or recent activity and compare the results side by side with the remaining balance.
 
 [Quick start](#quick-start) · [Model explanation](#how-to-read-the-score) · [Testing](#testing) · [Deployment](#deployment) · [PaySim experiments](#optional-paysim-experiments)
